@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.1.1",
+			"version": "0.2.0",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.1.1.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.2.0.zip",
 			"sections": {
-				"changelog": "<h4>0.1.1</h4><p>New neutral dark gray look, the same whether your computer is in light or dark mode.</p>"
+				"changelog": "<h4>0.2.0</h4><p>Use your own dot shapes in dithers, halftone and CMYK halftone (upload an SVG, PNG or JPEG), and turn or resize the built-in ones.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.2.0",
+			"released": "2026-12-22",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.2.0.zip"
+		},
 		{
 			"version": "0.1.1",
 			"released": "2026-12-22",
