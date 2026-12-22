@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.2.2",
+			"version": "0.3.0",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.2.2.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.3.0.zip",
 			"sections": {
-				"changelog": "<h4>0.2.2</h4><p>The Kitemath Spark at the top left goes back to the Kitemath Tools homepage. It asks first if you have work open.</p>"
+				"changelog": "<h4>0.3.0</h4><p>Teacher mode: click RTFM at the bottom right, then point at anything to see what it does.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.3.0",
+			"released": "2026-12-22",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.3.0.zip"
+		},
 		{
 			"version": "0.2.2",
 			"released": "2026-12-22",
@@ -34,11 +39,6 @@
 			"version": "0.1.1",
 			"released": "2026-12-22",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.1.1.zip"
-		},
-		{
-			"version": "0.1.0",
-			"released": "2026-12-22",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.1.0.zip"
 		}
 	]
 }
