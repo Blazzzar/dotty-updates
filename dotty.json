@@ -2,6 +2,23 @@
 	"name": "Dotty",
 	"slug": "dotty",
 	"homepage": "https://github.com/Blazzzar/dotty",
-	"channels": {},
-	"releases": []
+	"channels": {
+		"beta": {
+			"version": "0.1.0",
+			"requires": "5.8",
+			"tested": "7.1",
+			"requires_php": "7.4",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.1.0.zip",
+			"sections": {
+				"changelog": "<h4>0.1.0</h4><p>First version: 68 dithers, 80 picture effects, 41 things to make pictures from, layers, palettes, looping movement, and PNG, SVG, GIF and video export.</p>"
+			}
+		}
+	},
+	"releases": [
+		{
+			"version": "0.1.0",
+			"released": "2026-12-22",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.1.0.zip"
+		}
+	]
 }
