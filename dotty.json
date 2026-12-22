@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.3.0",
+			"version": "0.3.1",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.3.0.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.3.1.zip",
 			"sections": {
-				"changelog": "<h4>0.3.0</h4><p>Teacher mode: click RTFM at the bottom right, then point at anything to see what it does.</p>"
+				"changelog": "<h4>0.3.1</h4><p>Teacher mode is now blue, so its highlight is easy to tell from the orange that marks what you have selected.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.3.1",
+			"released": "2026-12-22",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.3.1.zip"
+		},
 		{
 			"version": "0.3.0",
 			"released": "2026-12-22",
@@ -34,11 +39,6 @@
 			"version": "0.2.0",
 			"released": "2026-12-22",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.2.0.zip"
-		},
-		{
-			"version": "0.1.1",
-			"released": "2026-12-22",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.1.1.zip"
 		}
 	]
 }
