@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.4.0",
+			"version": "0.4.1",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.4.0.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.4.1.zip",
 			"sections": {
-				"changelog": "<h4>0.4.0</h4><p>Presets can be kept in your WordPress account, exported and imported, and dithers have 22 more movements.</p>"
+				"changelog": "<h4>0.4.1</h4><p>Dotty no longer shows or receives the name or email address of whoever is signed in.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.4.1",
+			"released": "2026-12-23",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.4.1.zip"
+		},
 		{
 			"version": "0.4.0",
 			"released": "2026-12-23",
@@ -34,11 +39,6 @@
 			"version": "0.2.2",
 			"released": "2026-12-22",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.2.2.zip"
-		},
-		{
-			"version": "0.2.1",
-			"released": "2026-12-22",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.2.1.zip"
 		}
 	]
 }
