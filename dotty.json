@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.4.1",
+			"version": "0.4.2",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.4.1.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.4.2.zip",
 			"sections": {
-				"changelog": "<h4>0.4.1</h4><p>Dotty no longer shows or receives the name or email address of whoever is signed in.</p>"
+				"changelog": "<h4>0.4.2</h4><p>Twelve new kinds of static in the dither's Movement menu. The original Static is unchanged.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.4.2",
+			"released": "2026-12-23",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.4.2.zip"
+		},
 		{
 			"version": "0.4.1",
 			"released": "2026-12-23",
@@ -34,11 +39,6 @@
 			"version": "0.3.0",
 			"released": "2026-12-22",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.3.0.zip"
-		},
-		{
-			"version": "0.2.2",
-			"released": "2026-12-22",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.2.2.zip"
 		}
 	]
 }
