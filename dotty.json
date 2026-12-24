@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.6.1",
+			"version": "0.7.0",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.6.1.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.7.0.zip",
 			"sections": {
-				"changelog": "<h4>0.6.1</h4><p>Twelve wobbly ripples, seven ghostly movements and three ghostly presets.</p>"
+				"changelog": "<h4>0.7.0</h4><p>A Colorize layer that recolours the whole picture from one place, and a direction for rain and the other movements that travel one way.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.7.0",
+			"released": "2026-12-24",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.7.0.zip"
+		},
 		{
 			"version": "0.6.1",
 			"released": "2026-12-24",
@@ -34,11 +39,6 @@
 			"version": "0.4.2",
 			"released": "2026-12-23",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.4.2.zip"
-		},
-		{
-			"version": "0.4.1",
-			"released": "2026-12-23",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.4.1.zip"
 		}
 	]
 }
