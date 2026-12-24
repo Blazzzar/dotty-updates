@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.8.0",
+			"version": "0.9.0",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.8.0.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.9.0.zip",
 			"sections": {
-				"changelog": "<h4>0.8.0</h4><p>Mix several palettes in one picture, and choose which presets to export.</p>"
+				"changelog": "<h4>0.9.0</h4><p>Seven new effects made of light and signal, six new dithers, eight new dither movements, and ten presets.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.9.0",
+			"released": "2026-12-24",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.9.0.zip"
+		},
 		{
 			"version": "0.8.0",
 			"released": "2026-12-24",
@@ -34,11 +39,6 @@
 			"version": "0.6.0",
 			"released": "2026-12-24",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.6.0.zip"
-		},
-		{
-			"version": "0.5.0",
-			"released": "2026-12-23",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.5.0.zip"
 		}
 	]
 }
