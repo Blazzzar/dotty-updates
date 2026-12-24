@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.5.0",
+			"version": "0.6.0",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.5.0.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.6.0.zip",
 			"sections": {
-				"changelog": "<h4>0.5.0</h4><p>Click the picture to place the centre of anything that spreads from a point.</p>"
+				"changelog": "<h4>0.6.0</h4><p>A second movement for every dither, and fifteen new ripples.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.6.0",
+			"released": "2026-12-24",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.6.0.zip"
+		},
 		{
 			"version": "0.5.0",
 			"released": "2026-12-23",
@@ -34,11 +39,6 @@
 			"version": "0.4.0",
 			"released": "2026-12-23",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.4.0.zip"
-		},
-		{
-			"version": "0.3.1",
-			"released": "2026-12-22",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.3.1.zip"
 		}
 	]
 }
