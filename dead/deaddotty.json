@@ -3,17 +3,22 @@
     "slug": "deaddotty",
     "channels": {
         "beta": {
-            "version": "0.2.0",
+            "version": "0.3.0",
             "requires": "5.8",
             "tested": "6.8",
             "requires_php": "7.4",
-            "download_url": "https://blazzzar.github.io/dotty-updates/dead/zips/deaddotty-0.2.0.sealed",
+            "download_url": "https://blazzzar.github.io/dotty-updates/dead/zips/deaddotty-0.3.0.sealed",
             "sections": {
-                "changelog": "<h4>0.2.0</h4><p>What is new is listed in CHANGELOG.md inside the plugin.</p>"
+                "changelog": "<h4>0.3.0</h4><p>What is new is listed in CHANGELOG.md inside the plugin.</p>"
             }
         }
     },
     "releases": [
+        {
+            "version": "0.3.0",
+            "released": "2026-12-24",
+            "download_url": "https://blazzzar.github.io/dotty-updates/dead/zips/deaddotty-0.3.0.sealed"
+        },
         {
             "version": "0.2.0",
             "released": "2026-12-24",
