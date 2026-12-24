@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.9.1",
+			"version": "0.10.0",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.9.1.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.10.0.zip",
 			"sections": {
-				"changelog": "<h4>0.9.1</h4><p>Presets come back as they were after Surprise me.</p>"
+				"changelog": "<h4>0.10.0</h4><p>Rain and snow: set the size and density of the flakes, and seventeen new kinds.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.10.0",
+			"released": "2026-12-24",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.10.0.zip"
+		},
 		{
 			"version": "0.9.1",
 			"released": "2026-12-24",
@@ -34,11 +39,6 @@
 			"version": "0.7.0",
 			"released": "2026-12-24",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.7.0.zip"
-		},
-		{
-			"version": "0.6.1",
-			"released": "2026-12-24",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.6.1.zip"
 		}
 	]
 }
