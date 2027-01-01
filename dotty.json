@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.11.0",
+			"version": "0.11.1",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.11.0.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.11.1.zip",
 			"sections": {
-				"changelog": "<h4>0.11.0</h4><p>YouTube 4K and Instagram Reel videos at the best quality, and presets to take to other apps.</p>"
+				"changelog": "<h4>0.11.1</h4><p>Videos saved from Safari show true white.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.11.1",
+			"released": "2027-01-01",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.11.1.zip"
+		},
 		{
 			"version": "0.11.0",
 			"released": "2027-01-01",
@@ -34,11 +39,6 @@
 			"version": "0.9.0",
 			"released": "2026-12-24",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.9.0.zip"
-		},
-		{
-			"version": "0.8.0",
-			"released": "2026-12-24",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.8.0.zip"
 		}
 	]
 }
