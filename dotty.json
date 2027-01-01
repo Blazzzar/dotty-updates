@@ -4,17 +4,22 @@
 	"homepage": "https://github.com/Blazzzar/dotty",
 	"channels": {
 		"beta": {
-			"version": "0.10.0",
+			"version": "0.11.0",
 			"requires": "5.8",
 			"tested": "7.1",
 			"requires_php": "7.4",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.10.0.zip",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.11.0.zip",
 			"sections": {
-				"changelog": "<h4>0.10.0</h4><p>Rain and snow: set the size and density of the flakes, and seventeen new kinds.</p>"
+				"changelog": "<h4>0.11.0</h4><p>YouTube 4K and Instagram Reel videos at the best quality, and presets to take to other apps.</p>"
 			}
 		}
 	},
 	"releases": [
+		{
+			"version": "0.11.0",
+			"released": "2027-01-01",
+			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.11.0.zip"
+		},
 		{
 			"version": "0.10.0",
 			"released": "2026-12-24",
@@ -34,11 +39,6 @@
 			"version": "0.8.0",
 			"released": "2026-12-24",
 			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.8.0.zip"
-		},
-		{
-			"version": "0.7.0",
-			"released": "2026-12-24",
-			"download_url": "https://blazzzar.github.io/dotty-updates/zips/dotty-0.7.0.zip"
 		}
 	]
 }
